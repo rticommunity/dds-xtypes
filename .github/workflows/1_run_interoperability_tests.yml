@@ -37,7 +37,7 @@ jobs:
       uses: actions/checkout@v4
     - uses: actions/setup-python@v5
       with:
-        python-version: '3.11.4'
+        python-version: '3.11'
     - name: Download shape_main executables
       uses: robinraju/release-downloader@v1.10
       with:
@@ -100,7 +100,7 @@ jobs:
           merge-multiple: true
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11.4'
+          python-version: '3.11'
       - name: Install Python requirements
         run: pip install --requirement requirements.txt
       - name: Merge normal test reports
